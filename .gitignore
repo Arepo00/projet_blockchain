@@ -1,0 +1,11 @@
+# Maven
+backend/target/
+
+# Flutter/Android/iOS build outputs
+frontend/build/
+frontend/.dart_tool/
+frontend/.packages
+
+# SQLite database
+target/
+*.db
