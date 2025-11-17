@@ -1,0 +1,16 @@
+name: medtrace_frontend
+description: Interface Flutter pour la traçabilité des médicaments
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  google_fonts: ^6.2.1
+
+flutter:
+  uses-material-design: true
